@@ -1,32 +1,52 @@
-<p align="left">
-  <img src="./assets/zen-header.svg" alt="Pedro Lisboa — Software Developer. Computer Science, backend and databases. Code. Debug. Breathe. Stack: C#, .NET, SQL Server, Python, JavaScript." width="100%"/>
+<h1 align="center">Pedro Lisboa</h1>
+
+<p align="center">
+  <strong>Software Developer | Computer Science Student | Backend &amp; Databases</strong>
 </p>
 
-<p align="left">
-  <a href="https://www.lisboadev.com/"><img src="./assets/portfolio.svg" height="40" alt="Visit my portfolio"/></a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/lisboadev"><img src="./assets/linkedin.svg" height="40" alt="Connect on LinkedIn"/></a>
-  &nbsp;
-  <a href="https://github.com/Lianakin1?tab=overview#js-contribution-activity"><img src="./assets/activity.svg" height="40" alt="Explore GitHub activity"/></a>
+<p align="center">
+  <em>Code. Debug. Breathe.</em>
 </p>
 
-### About
+<p align="center">
+  <a href="https://www.lisboadev.com/">Portfolio</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/lisboadev">LinkedIn</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/Lianakin1?tab=overview#js-contribution-activity">GitHub Activity</a>
+</p>
 
-Computer Science student and software developer focused on backend development, databases and clean architecture. I enjoy turning ideas into useful, maintainable software.
+---
 
-### Selected work
+<table>
+  <tr>
+    <td width="58%" valign="top">
+      <strong>About me</strong>
+      <p>I'm a software developer and Computer Science student from Brazil, with hands-on experience in C#, .NET and SQL Server.</p>
+      <p>I enjoy solving problems, improving databases and building practical, maintainable software. I'm interested in software architecture, automation and learning new technologies.</p>
+    </td>
+    <td width="42%" valign="top">
+      <strong>What I work with</strong>
+      <p><strong>Primary</strong><br/>C# · .NET</p>
+      <p><strong>Data</strong><br/>SQL · SQL Server</p>
+      <p><strong>Also</strong><br/>Python · JavaScript</p>
+    </td>
+  </tr>
+</table>
 
 <details>
-<summary><b>Frango Byte</b> — Software & digital solutions</summary>
+  <summary><strong>Selected projects</strong></summary>
 
-Software, websites, and automation solutions for businesses.
+  - **Frango Byte** — Software and digital solutions.
+  - **Book Studio** — A workspace for writers and their creative projects.
 
 </details>
 
-<details>
-<summary><b>Book Studio</b> — A workspace for writers</summary>
+---
 
-A writing workspace for organizing chapters, characters, timelines, and creative projects.
-
-</details>
-
+<p align="center">
+  <code>Visual Studio</code>&nbsp;
+  <code>VS Code</code>&nbsp;
+  <code>Git</code>&nbsp;
+  <code>SQL Server</code>
+</p>
