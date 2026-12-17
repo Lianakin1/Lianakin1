@@ -1,25 +1,32 @@
-<img align="right" src="https://avatars.githubusercontent.com/u/226155721?v=4" width="96" alt="A dog in meditation" />
+<p align="left">
+  <img src="./assets/zen-header.svg" alt="Pedro Lisboa — Software Developer. Computer Science, backend and databases. Code. Debug. Breathe. Stack: C#, .NET, SQL Server, Python, JavaScript." width="100%"/>
+</p>
 
-# Pedro Lisboa
-
-**Software Developer · Computer Science**
-
-*Code. Debug. Breathe.*
-
-[Portfolio](https://www.lisboadev.com/) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/lisboadev)
-
----
+<p align="left">
+  <a href="https://www.lisboadev.com/"><img src="./assets/portfolio.svg" height="40" alt="Visit my portfolio"/></a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/lisboadev"><img src="./assets/linkedin.svg" height="40" alt="Connect on LinkedIn"/></a>
+  &nbsp;
+  <a href="https://github.com/Lianakin1?tab=overview#js-contribution-activity"><img src="./assets/activity.svg" height="40" alt="Explore GitHub activity"/></a>
+</p>
 
 ### About
 
-I'm a Computer Science student and software developer building practical solutions with a focus on backend development, databases and clean architecture.
-
-### Stack
-
-`C#` &nbsp; `.NET` &nbsp; `SQL Server` &nbsp; `Python` &nbsp; `JavaScript`
+Computer Science student and software developer focused on backend development, databases and clean architecture. I enjoy turning ideas into useful, maintainable software.
 
 ### Selected work
 
-- **Frango Byte** — Software and digital solutions.
-- **Book Studio** — A workspace for writers and their creative projects.
+<details>
+<summary><b>Frango Byte</b> — Software & digital solutions</summary>
+
+Software, websites, and automation solutions for businesses.
+
+</details>
+
+<details>
+<summary><b>Book Studio</b> — A workspace for writers</summary>
+
+A writing workspace for organizing chapters, characters, timelines, and creative projects.
+
+</details>
 

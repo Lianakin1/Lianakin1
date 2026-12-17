@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="244" viewBox="0 0 850 244" role="img" aria-labelledby="title desc">
+<title id="title">Pedro Lisboa — Software Developer</title>
+<desc id="desc">Computer Science, backend development and databases. Code. Debug. Breathe. C sharp, .NET, SQL Server, Python, JavaScript.</desc>
+<rect x="0.5" y="0.5" width="849" height="243" rx="17" fill="#12171B" stroke="#303A35"/>
+<rect x="1" y="1" width="848" height="242" rx="16" fill="none" stroke="#273229"/>
+<rect x="30" y="32" width="4" height="117" rx="2" fill="#8FA477"/>
+<g font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
+<text x="49" y="46" font-size="12" font-weight="600" letter-spacing="2.1" fill="#A6BA91">SOFTWARE DEVELOPER</text>
+<text x="47" y="94" font-size="43" font-weight="650" letter-spacing="-1.6" fill="#F1F2ED">Pedro Lisboa</text>
+<text x="49" y="123" font-size="17" fill="#B8C0B6">Computer Science · Backend &amp; Databases</text>
+<circle cx="53" cy="145" r="4" fill="#A6BA91"/>
+<text x="65" y="150" font-size="14" fill="#A7B2A6" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">Code. Debug. Breathe.</text>
+<g transform="translate(657 43)" stroke="#5E7558" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M30 13 L7 35 L30 57 M106 13 L129 35 L106 57" stroke-width="3"/>
+<path d="M78 7 L57 63" stroke="#A6BA91" stroke-width="3"/>
+<path d="M0 82H136" stroke="#303C33" stroke-width="1"/>
+<circle cx="106" cy="94" r="2.6" fill="#73866D" stroke="none"/><circle cx="120" cy="94" r="2.6" fill="#73866D" stroke="none"/><circle cx="134" cy="94" r="2.6" fill="#A6BA91" stroke="none"/>
+</g>
+<path d="M30 171 H820" stroke="#344038" stroke-width="1"/>
+<g font-size="14" font-weight="550" fill="#D6DED2">
+<rect x="30" y="188" width="72" height="30" rx="7" fill="#202A25" stroke="#36463A"/>
+<text x="66" y="208" text-anchor="middle">C#</text>
+<rect x="113" y="188" width="80" height="30" rx="7" fill="#202A25" stroke="#36463A"/>
+<text x="153" y="208" text-anchor="middle">.NET</text>
+<rect x="204" y="188" width="123" height="30" rx="7" fill="#202A25" stroke="#36463A"/>
+<text x="265.5" y="208" text-anchor="middle">SQL Server</text>
+<rect x="338" y="188" width="94" height="30" rx="7" fill="#202A25" stroke="#36463A"/>
+<text x="385" y="208" text-anchor="middle">Python</text>
+<rect x="443" y="188" width="115" height="30" rx="7" fill="#202A25" stroke="#36463A"/>
+<text x="500.5" y="208" text-anchor="middle">JavaScript</text>
+</g>
+<text x="820" y="207" text-anchor="end" font-size="12" letter-spacing="1.5" fill="#8FA477" font-family="ui-monospace, monospace">LISBOA.DEV</text>
+</g></svg>
